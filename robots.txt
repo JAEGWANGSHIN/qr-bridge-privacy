@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaegwangshin.github.io/qr-bridge-privacy/sitemap.xml
